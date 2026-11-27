@@ -37,7 +37,7 @@ Please [**register for the workshop**](https://framaforms.org/eqasim-workshop-20
   - Advances on eqasim for Switzerland
 * - Tarek Chouaki (IRT SystemX, LVMT)
   - File caching proxy and Jenkins depoyment
-* - Pierre Fréval (Societé des Grand Projets)
+* - Gabriel Chepelov, Pierre Fréval (Societé des Grand Projets)
   - Output and methodology documentation
 * - **11h20 - 12h00**
   - **Use cases in energy**
