@@ -13,8 +13,7 @@
   - From Paris, take **RER A** to **Noisy-Champs**
   <br /> Check the [map](https://maps.app.goo.gl/VyLQ7VnEjp5kzvS2A) for the exact location of the entrance to the campus.
 * - Connection 	
-  - Remote participation on Teams
-  <br /> (link to be published here the day before)
+  -  [**Remote participation link**](https://visio.numerique.gouv.fr/krn-takr-gul)
 ```
 
 ## Registration
