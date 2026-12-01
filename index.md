@@ -4,8 +4,8 @@ hide-toc: true
 
 # eqasim
 
-```{important} Registration is open for the 
-{doc}`the next eqasim workshop <workshop-2026>`, 30 November 2026, in Paris!
+```{important} Thank you everyone for having participated in
+{doc}`this year's eqasim workshop <workshop-2026>`, 30 November 2026, in Paris!
 ```
 
 The *eqasim framework* helps you set up agent-based transport simulations based on [MATSim](https://matsim.org/) in a standardized way.

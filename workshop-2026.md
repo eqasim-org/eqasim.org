@@ -1,5 +1,9 @@
 # The eqasim workshop 2026
 
+```{important} Thank you for participating!
+The workshop has been a great success with over 60 registered participants (about 35= on site) from 25+ organizations in nine countries. Thanks to everyone for participating and see you next year!
+```
+
 ```{list-table}
 :header-rows: 0
 :label: overview
