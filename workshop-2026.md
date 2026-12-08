@@ -1,7 +1,7 @@
 # The eqasim workshop 2026
 
 ```{important} Thank you for participating!
-The workshop has been a great success with over 60 registered participants (about 35= on site) from 25+ organizations in nine countries. Thanks to everyone for participating and see you next year!
+The workshop has been a great success with over 60 registered participants (about 35+ on site) from 25+ organizations in nine countries. Thanks to everyone for participating and see you next year!
 ```
 
 ```{list-table}
@@ -33,21 +33,21 @@ Please [**register for the workshop**](https://framaforms.org/eqasim-workshop-20
 * - **10h00 - 10h20**
   - **Introduction**
 * - Sebastian Hörl (IRT SystemX, GRETTIA)
-  - Welcome & recent developments in France
+  - Welcome & recent developments in France ([Link](https://slides.com/sebastianhorl/eqasim-workshop-2026))
 * - **10h20 - 11h20**
   - **General**
-* - Milos Balac (ETH Zurich, CSFM)
-  - Advances on eqasim for Switzerland
+* - Milos Balac (ETH Zurich, CSFM) 
+  - Advances on eqasim for Switzerland ([Link](https://polybox.ethz.ch/index.php/s/DfKmat8Qw6nCMQc))
 * - Tarek Chouaki (IRT SystemX, LVMT)
-  - File caching proxy and Jenkins depoyment
+  - File caching proxy and Jenkins depoyment ([Link](_static/workshop/eqasim_workshop_2026_irtx.pptx))
 * - Gabriel Chepelov, Pierre Fréval (Societé des Grand Projets)
-  - Output and methodology documentation
+  - Output and methodology documentation ([Link](_static/workshop/eqasim_workshop_2026_sgp.pdf))
 * - **11h20 - 12h00**
   - **Use cases in energy**
 * - Yoann Chiche (MINES Paris PSL)
-  - Exploring Spatial Variability in Aggregated Electric Vehicle Charging Load Profiles
+  - Exploring Spatial Variability in Aggregated Electric Vehicle Charging Load Profiles ([Link](_static/workshop/eqasim_workshop_2026_mines_chiche.pdf))
 * - Mattia Samorè (Univ. Padua)
-  - From eqasim populations to grid-constrained EV charging: a Lyon case study
+  - From eqasim populations to grid-constrained EV charging: a Lyon case study ([Link](_static/workshop/eqasim_workshop_2026_upadua.pptx))
 * - **12h00 - 13h00**
   - **Break**
 * - 
@@ -55,13 +55,13 @@ Please [**register for the workshop**](https://framaforms.org/eqasim-workshop-20
 * - **13h00 - 14h20**
   - **Use cases in different transport simulators**
 * - Alix Ngari Lendoye (EIGSI)
-  - Integrating eqasim Synthetic Populations and Activity Chains into SUMO
+  - Integrating eqasim Synthetic Populations and Activity Chains into SUMO ([Link](_static/workshop/eqasim_workshop_2026_sumo.pptx))
 * - Alexandre TISSANDIER (Argonne, MINES Paris)
-  - Simulating an eqasim population in POLARIS
+  - Simulating an eqasim population in POLARIS ([Link](_static/workshop/eqasim_workshop_2026_polaris.pptx))
 * - Lucas Javaudin (LVMT, IPP)
-  - Modeling intra-household joint travel with eqasim and METROPOLIS2
+  - Modeling intra-household joint travel with eqasim and METROPOLIS2 
 * - Vincent Leblond, Marie Laurent (tellae)
-  - From a coupling of eqasim with mobile phone data in Madrid to a traffic assignment with aequilibrae
+  - From a coupling of eqasim with mobile phone data in Madrid to a traffic assignment with aequilibrae ([Link](_static/workshop/eqasim_workshop_2026_tellae.pdf))
 * - **14h20 - end**
   - **Discussion**
 * - 
